@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class WelcomController {
     @GetMapping("/message")
     public String getWelcome(){
-        return "Welcome to demo app version 3";
+        return "Welcome to demo app version 4";
     }
 }
